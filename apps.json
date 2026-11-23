@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "310",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-310/absorb-1.15.1-310-pre.ipa",
+      "buildVersion": "311",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-311/absorb-1.15.1-311-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "311",
+          "date": "2026-11-23T00:24:22Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-311/absorb-1.15.1-311-pre.ipa",
+          "size": 48831411,
+          "localizedDescription": "# v1.15.1-311\n\n## Beta 3\n\n### Settings\n- **New** - Each section opens as its own page\n- **New** - Appearance has a live preview and one color choice\n- **New** - True cover colors option, for colors closer to the cover\n\n### Colors\n- **New** - Soft glow at the top in the playing book's cover color\n- **Fix** - Cover colors no longer turn pink in dark mode\n- **Improved** - App color only on things that are on or selected\n\n### Android TV\n- **New** - Android TV app, sign in from your phone\n- **New** - Game controller A and B work as OK and Back\n\n### Sign-in\n- **Fix** - iPhones stay signed in after sitting in the background (#501)\n- **Fix** - BookOrbit no longer signs you out when the server is slow\n\n\n### Installing on a TV\nMost Android TVs need the 32-bit build, so grab `absorb-1.15.1-311-armeabi-v7a-pre.apk` (50 MB). The universal APK works on every TV too, but it's 140 MB.\n\nOr skip the APK: ask to join the Play testers on [Discord](https://discord.gg/vkEg8w7RUd) or by emailing absorb@barnabashq.com with the email on your Play account, and Absorb will show up in the Play Store on your Google TV."
+        },
         {
           "version": "1.15.1",
           "buildVersion": "310",
