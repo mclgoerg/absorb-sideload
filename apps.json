@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "311",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-311/absorb-1.15.1-311-pre.ipa",
+      "buildVersion": "312",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-312/absorb-1.15.1-312-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "312",
+          "date": "2026-11-24T23:27:24Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-312/absorb-1.15.1-312-pre.ipa",
+          "size": 48876213,
+          "localizedDescription": "# v1.15.1-312\n\n## Beta 4\n\n### Player\n- **Improved** - Bigger playback buttons in the full screen player\n- **Fix** - Taking out both earbuds no longer skips forward\n- **Fix** - No rewind on resume after jumping to a chapter or seeking while paused\n\n### Material 3 Expressive\n- **New** - Tab bar floats as a pill and shrinks as you scroll\n- **New** - Ebook reader and long skip buttons get the Expressive shapes\n\n### Casting\n- **New** - BookOrbit books, narrated ebooks and downloads can be cast\n- **New** - Cast through this phone, for servers a cast device can't reach\n- **Fix** - Pause, buffering and sleep timer while casting, thanks to Serph91P (#405)\n\n### Android TV\n- **New** - On-screen keyboard that works with any remote\n- **New** - Equalizer, and a Recently listened sort\n- **Fix** - Sort is reachable from Books, and Series no longer jumps back to Books\n\n### Settings and sync\n- **Fix** - Settings sync no longer overwrites the other device or uploads when nothing changed\n- **New** - Backups and sync include the newer look settings\n- **Fix** - Theme and colors switch along with the account\n\n### Colors\n- **Fix** - Brown and tan covers no longer turn the app purple\n- **Improved** - Appearance preview shows the real card\n\n### BookOrbit\n- **Fix** - App freezing when a BookOrbit book starts playing"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "311",
