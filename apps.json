@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "313",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-313/absorb-1.15.1-313-pre.ipa",
+      "buildVersion": "314",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-314/absorb-1.15.1-314-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "314",
+          "date": "2026-12-08T17:38:47Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-314/absorb-1.15.1-314-pre.ipa",
+          "size": 49089951,
+          "localizedDescription": "# v1.15.1-314\n\n## Beta 6\n\n### Player\n- **New** - Options for chapter marks on the progress bar and chapter buttons on the chapter bar\n- **Fix** - A paused book no longer starts playing on the phone when the car is turned off\n\n### Look\n- **New** - Tonal, Hydro dip, Soak and Soak in card backgrounds made from the cover's colors\n- **Improved** - More of the Expressive look: sleep timer button, progress bar, joined cards\n\n### Car mode\n- **Improved** - Reworked with the book's colors, bigger buttons and a landscape layout\n\n### History and stats\n- **New** - Playback history as a timeline for each day\n- **Improved** - Redesigned stats widget\n\n### Reader\n- **New** - Disappearing Ink read along look\n- **Fix** - Highlight taps and page swipes on iPhone and iPad\n\n### Watch\n- **New** - The GitHub watch app can update itself along with the phone (Auto update in the watch's settings). It needs a one time adb command to allow installs from Absorb:\n  `adb shell appops set com.barnabas.absorb REQUEST_INSTALL_PACKAGES allow`\n- **New** - Sleep wind down and delete finished downloads\n\n### BookOrbit\n- **New** - Admins can close a request with a book that is already in the library"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "313",
