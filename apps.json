@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "314",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-314/absorb-1.15.1-314-pre.ipa",
+      "buildVersion": "315",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-315/absorb-1.15.1-315-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "315",
+          "date": "2026-12-10T17:30:18Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-315/absorb-1.15.1-315-pre.ipa",
+          "size": 49211149,
+          "localizedDescription": "# v1.15.1-315\n\n## Beta 7\n\n### All platforms\n- **New** - Year in review picture to share, with layouts, colors and filters\n- **New** - Options for the title under the cover and shapes around the controls\n- **New** - Save a copy of any file from File info to the device\n- **New** - Sort BookOrbit book requests by status or date\n- **Improved** - The page name now sits at the top of each page in place of the ABSORB line, leaving more room\n- **Fix** - A playlist or collection queue keeps its order with no connection, so Up next still shows\n- **Fix** - Up next updates when a book is added to the series or renamed on the server\n\n### Android\n- Nothing Android specific in this build\n\n### Windows\n- **New** - Download books and listen offline\n- **New** - The app updates itself from GitHub releases\n- **New** - Mica and Frosted window backgrounds on Windows 11\n- **New** - Keyboard shortcuts, right click and a mouse's back button work\n  - Space: play or pause\n  - Ctrl + Left or Right: skip back or forward\n  - Ctrl + Shift + Left or Right: previous or next chapter\n  - Ctrl + 1 to 5: switch tabs\n  - Ctrl + F: search\n  - Ctrl + comma: settings\n  - Alt + Left: go back\n- **Improved** - Settings shows the picked section beside the side menu instead of listing the sections twice\n- **Fix** - The reader keeps its place when the window is resized\n- **Fix** - The side menu icons no longer spread apart as it closes\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- **New** - Liquid Glass look on iOS 26: glass player buttons, sheets and widgets, with Liquid Glass turned on in Appearance"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "314",
