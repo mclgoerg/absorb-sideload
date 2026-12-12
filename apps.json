@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "315",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-315/absorb-1.15.1-315-pre.ipa",
+      "buildVersion": "316",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-316/absorb-1.15.1-316-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "316",
+          "date": "2026-12-12T07:19:19Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-316/absorb-1.15.1-316-pre.ipa",
+          "size": 49267843,
+          "localizedDescription": "# v1.15.1-316\n\n## Beta 8\n\n### All platforms\n- **New** - Tonal style that colors the whole app from the book cover, with a strength slider\n- **New** - Round card buttons as a choice beside the pills, with progress rings\n- **New** - Turn reader pages by tap, swipe or both\n- **Improved** - Reader chapter lists open at the current chapter\n- **Fix** - Progress keeps saving after leaving home Wi-Fi\n- **Fix** - BookOrbit sessions on the stats page show their positions\n\n### Android\n- **New** - Use the system wallpaper color as the app color\n\n### Windows\n- **New** - Redesigned player with a chapter pop-up and round buttons\n- **New** - Mini player window that stays on top\n- **Improved** - Start screen, Title under the cover and Shapes around the controls now work\n- **Improved** - Hand cursor over anything you can click\n\n### Web\n- **New** - Absorb in a browser for Audiobookshelf and BookOrbit, as a Docker image or a zip\n- **New** - Same redesigned player and mini player as Windows\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- Nothing iOS specific in this build"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "315",
