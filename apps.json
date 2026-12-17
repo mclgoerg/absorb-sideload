@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "317",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-317/absorb-1.15.1-317-pre.ipa",
+      "buildVersion": "318",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "318",
+          "date": "2026-12-17T13:52:50Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
+          "size": 50603440,
+          "localizedDescription": "# v1.15.1-318\n\n## Beta 10\n\n### All platforms\n- **New** - Book, series, author and episode details open as cards\n- **New** - Simpler ebook reader controls\n- **New** - Undo after a jump, saved words, and Free up space for downloads\n- **New** - Share your stats for a week, month or year\n- **Improved** - New look for Stats\n- **Improved** - Read along counts as listening time on BookOrbit, with a setting to change it\n- **Fix** - Listening time counted over and over (#552)\n- **Fix** - Progress not syncing for books downloaded under another account (#376)\n\n### Android\n- **New** - Read along and Live transcript show the words right on the player card\n- **New** - New landscape layout\n- **New** - Android Auto shows your last book ready to play, and Continue is sorted by last listened (#545)\n\n### Windows\n- **New** - Library list view and bigger Continue cards\n- **Fix** - Jumping to another file in a book started it from the top\n\n### Web\n- **New** - Library list view and bigger Continue cards\n- **Fix** - Covers disappearing after scrolling\n\n### Wear OS\n- **Fix** - Lists cut off on round screens\n- **Fix** - Sleep countdown starting right after pressing play\n\n### iOS\n- **New** - Same card words and landscape layout as Android\n- **Improved** - CarPlay Continue is sorted by last listened"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "317",
