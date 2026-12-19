@@ -11,9 +11,17 @@
       "localizedDescription": "A modern cross-platform Audiobookshelf client. This unofficial source tracks IPA files published by the upstream Absorb GitHub releases.",
       "iconURL": "https://raw.githubusercontent.com/pounat/absorb/main/assets/icon/app_icon.png",
       "version": "1.15.1",
-      "buildVersion": "318",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
+      "buildVersion": "319",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-319/absorb-1.15.1-319-pre.ipa",
       "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "319",
+          "date": "2026-12-19T07:30:39Z",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-319/absorb-1.15.1-319-pre.ipa",
+          "size": 50784460,
+          "localizedDescription": "# v1.15.1-319\n\n## Beta 11\n\n### All platforms\n- **New** - Pick one look for the app: Classic, Expressive, Flat or E-ink\n- **New** - Book details match the player card\n- **Fix** - Stats blank on BookOrbit 3.13\n- **Fix** - Streak stopping at 365 days (#489)\n\n### Android\n- **New** - Haptics\n- **Fix** - Read along failing on some downloaded books\n\n### Windows\n- **New** - Full screen\n\n### Web\n- Nothing web specific in this build\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- **New** - Haptics\n- **Improved** - Same player card as Android"
+        },
         {
           "version": "1.15.1",
           "buildVersion": "318",
